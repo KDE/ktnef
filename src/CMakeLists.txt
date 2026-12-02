@@ -88,7 +88,11 @@ install(
 )
 
 ecm_qt_install_logging_categories(EXPORT KTNEF FILE ktnef.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
-ecm_generate_qdoc(KPim6Tnef ktnef.qdocconf)
+ecm_generate_qdoc(KPim6Tnef ktnef.qdocconf
+    HEADERS
+        ${KTnef_HEADERS}
+        ktnef_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6Tnef
     PACKAGE_NAME "KPim6Tnef"
