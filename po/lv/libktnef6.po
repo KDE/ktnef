@@ -4,13 +4,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libktnef\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-04 00:46+0000\n"
-"PO-Revision-Date: 2024-11-22 13:18+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +40,7 @@ msgstr "Izsūtītājs pieprasījis piegādes paziņojumu"
 
 #: mapi.cpp:29
 msgid "Originator Return Address"
-msgstr "Izstūtītāja atpakaļadrese"
+msgstr "Izsūtītāja atpakaļadrese"
 
 #: mapi.cpp:30 mapi.cpp:137
 msgid "Priority"
@@ -55,7 +56,7 @@ msgstr "Saņēmēja mainīšana aizliegta"
 
 #: mapi.cpp:33
 msgid "Original Sensitivity"
-msgstr "Orģinālā sensitivitāte"
+msgstr "Sākotnējā jutība"
 
 #: mapi.cpp:34
 msgid "Report Tag"
@@ -75,7 +76,7 @@ msgstr "Klienta nosūtīšanas laiks"
 
 #: mapi.cpp:38
 msgid "Sent Representing Search Key"
-msgstr "Nosūtīts, pārstāvot meklēšanas atslēgu"
+msgstr "Pārstāvētā sūtītāja meklēšanas atslēga"
 
 #: mapi.cpp:39
 msgid "Subject Prefix"
@@ -83,11 +84,11 @@ msgstr "Temata prefikss"
 
 #: mapi.cpp:40
 msgid "Sent Representing Entry ID"
-msgstr "Nosūtīts, pārstāvot ieraksta ID"
+msgstr "Pārstāvētā sūtītāja ieraksta ID"
 
 #: mapi.cpp:41
 msgid "Sent Representing Name"
-msgstr "Nosūtīts, pārstāvot vārdu"
+msgstr "Pārstāvētā sūtītāja vārds"
 
 #: mapi.cpp:42
 msgid "Message Submission ID"
@@ -107,11 +108,11 @@ msgstr "Pieprasīta reakcija"
 
 #: mapi.cpp:46
 msgid "Sent Representing Address Type"
-msgstr "Nosūtīts, pārstāvot adreses tipu"
+msgstr "Pārstāvētā sūtītāja adreses tips"
 
 #: mapi.cpp:47
 msgid "Sent Representing E-mail Address"
-msgstr "Nosūtīts, pārstāvot e-pasta adresi"
+msgstr "Pārstāvētā sūtītāja e-pasta adrese"
 
 #: mapi.cpp:48
 msgid "Conversation Topic"
@@ -167,7 +168,7 @@ msgstr "Vēstules piegādes laiks"
 
 #: mapi.cpp:61
 msgid "Message Flags"
-msgstr "Vēstules karodziņi"
+msgstr "Vēstules karogi"
 
 #: mapi.cpp:62
 msgid "Message Size"
@@ -179,7 +180,7 @@ msgstr "Vecāka ieraksta ID"
 
 #: mapi.cpp:64
 msgid "Sent-Mail Entry ID"
-msgstr "Nosūtītāja ziņojuma kopijas ieraksta ID"
+msgstr "Nosūtītās vēstules ieraksta ID"
 
 #: mapi.cpp:65
 msgid "Message Recipients"
@@ -187,7 +188,7 @@ msgstr "Vēstuļu saņēmēji"
 
 #: mapi.cpp:66
 msgid "Submit Flags"
-msgstr "Nosūtīšanas karodziņi"
+msgstr "Nosūtīšanas karogi"
 
 #: mapi.cpp:67
 msgid "Has Attachment"
@@ -227,11 +228,11 @@ msgstr "Ieraksta atslēga"
 
 #: mapi.cpp:76
 msgid "Store Record Key"
-msgstr "Glabāt ieraksta atslēga"
+msgstr "Krātuves ieraksta atslēga"
 
 #: mapi.cpp:77
 msgid "Store Entry ID"
-msgstr "Glabāt ieraksta ID"
+msgstr "Krātuves ieraksta ID"
 
 #: mapi.cpp:78
 msgid "Object Type"
@@ -295,15 +296,15 @@ msgstr "Darbības datums"
 
 #: mapi.cpp:93
 msgid "Display Name"
-msgstr "Parādīšanas datums"
+msgstr "Attēlojamais vārds"
 
 #: mapi.cpp:94
 msgid "Creation Time"
-msgstr "Izveidošanas datums"
+msgstr "Izveidošanas laiks"
 
 #: mapi.cpp:95
 msgid "Last Modification Time"
-msgstr "Pēdējās izmaiņas datums"
+msgstr "Pēdējo izmaiņu laiks"
 
 #: mapi.cpp:96
 msgid "Search Key"
@@ -311,7 +312,7 @@ msgstr "Meklēšanas atslēga"
 
 #: mapi.cpp:97
 msgid "Store Support Mask"
-msgstr "Saglabāt atbalsta maska"
+msgstr "Krātuves atbalsta maska"
 
 #: mapi.cpp:98
 msgid "MDB Provider"
@@ -347,7 +348,7 @@ msgstr "Pielikuma MIME birka"
 
 #: mapi.cpp:106
 msgid "Attachment Flags"
-msgstr "Pielikuma karodziņi"
+msgstr "Pielikuma karogi"
 
 #: mapi.cpp:107
 msgid "Account"
@@ -355,7 +356,7 @@ msgstr "Konts"
 
 #: mapi.cpp:108
 msgid "Generation"
-msgstr "Ģenerēšana"
+msgstr "Paaudze"
 
 #: mapi.cpp:109
 msgid "Given Name"
@@ -387,7 +388,7 @@ msgstr "Uzņēmuma nosaukums"
 
 #: mapi.cpp:116
 msgid "Title"
-msgstr "Uzruna"
+msgstr "Amats"
 
 #: mapi.cpp:117
 msgid "Department Name"
@@ -491,7 +492,7 @@ msgstr "OEM koda lapa"
 
 #: mapi.cpp:152
 msgid "Contact File Under"
-msgstr "Kontakta datne zem"
+msgstr "Kontakts kārtots kā"
 
 #: mapi.cpp:153
 msgid "Contact Last Name And First Name"
@@ -503,7 +504,7 @@ msgstr "Kontakta uzņēmums un pilns vārds"
 
 #: mapi.cpp:156
 msgid "Contact EMail-1 Full"
-msgstr "Kontakta e-pasts 1 ir pilns"
+msgstr "Kontakta e-pasts 1 (pilns)"
 
 #: mapi.cpp:157
 msgid "Contact EMail-1 Address Type"
@@ -523,11 +524,11 @@ msgstr "Kontakta e-pasta 1 ieraksta ID"
 
 #: mapi.cpp:162
 msgid "Contact EMail-2 Full"
-msgstr "Kontakta e-pasts 2 ir pilns"
+msgstr "Kontakta e-pasts 2 (pilns)"
 
 #: mapi.cpp:163
 msgid "Contact EMail-2 Address Type"
-msgstr "Kontakta e-pasts 2 adreses tips"
+msgstr "Kontakta e-pasta 2 adreses tips"
 
 #: mapi.cpp:164
 msgid "Contact EMail-2 Address"
@@ -563,7 +564,7 @@ msgstr "Tikšanās atbildes statuss"
 
 #: mapi.cpp:174
 msgid "Appointment Is Recurring"
-msgstr "Tikšanās atkārtojās"
+msgstr "Tikšanās atkārtojas"
 
 #: mapi.cpp:175
 msgid "Appointment Recurrence Type"
@@ -579,15 +580,15 @@ msgstr "Atgādināšanas laiks"
 
 #: mapi.cpp:178
 msgid "Reminder Set"
-msgstr "Atgādinājums uzlikts"
+msgstr "Atgādinājums iestatīts"
 
 #: mapi.cpp:179
 msgid "Start Date"
-msgstr "Sākuma laiks"
+msgstr "Sākuma datums"
 
 #: mapi.cpp:180
 msgid "End Date"
-msgstr "Beigu laiks"
+msgstr "Beigu datums"
 
 #: mapi.cpp:181
 msgid "Reminder Next Time"
