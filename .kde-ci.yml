@@ -11,4 +11,5 @@ Dependencies:
 Options:
  require-passing-tests-on: ['@all']
  enable-lsan: True
+ enable-ubsan: true
  run-installed-library-check-on: ['@all']
