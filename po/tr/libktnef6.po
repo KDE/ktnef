@@ -7,13 +7,13 @@
 # Serhat Demirkol <serhat_demirkol@yahoo.com>, 2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2014.
 # Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
-# SPDX-FileCopyrightText: 2022, 2023, 2024 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdepimlibs-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-04 00:46+0000\n"
-"PO-Revision-Date: 2024-03-01 16:03+0300\n"
+"PO-Revision-Date: 2026-12-30 16:55+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 24.02.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "(http: //www.transifex.com/projects/p/kdepimlibs-k-tr/language/tr/)\n"
 
 #: formatter.cpp:292
@@ -83,7 +83,7 @@ msgstr "Temsili Arama Anahtarı Gönderildi"
 
 #: mapi.cpp:39
 msgid "Subject Prefix"
-msgstr "Konu Öneki"
+msgstr "Konu Ön Eki"
 
 #: mapi.cpp:40
 msgid "Sent Representing Entry ID"
@@ -267,7 +267,7 @@ msgstr "RTF Sıkıştırılmış"
 
 #: mapi.cpp:85
 msgid "RTF Sync Prefix Count"
-msgstr "Önek Sayısını RTF Eşzamanla"
+msgstr "Ön Ek Sayısını RTF Eşzamanla"
 
 #: mapi.cpp:86
 msgid "RTF Sync Trailing Count"
@@ -415,7 +415,7 @@ msgstr "İkinci Ad"
 
 #: mapi.cpp:122
 msgid "Display Name Prefix"
-msgstr "Görünen Ad Öneki"
+msgstr "Görünen Ad Ön Eki"
 
 #: mapi.cpp:127
 msgid "From"
